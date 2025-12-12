@@ -1,0 +1,9 @@
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:app": "/home/fernando/Documentos/QA/mobile-appium-starter/src/test/resources/app/android/mda-2.0.2-23.apk",
+  "appium:deviceName": "AndroidDevice",
+  "appium:udid": "JJWGEUINPFRWAI6L",
+  "appium:autoGrantPermissions": true
+}
+

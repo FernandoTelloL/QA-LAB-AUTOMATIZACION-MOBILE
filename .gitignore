@@ -1,0 +1,38 @@
+# Maven
+/target/
+*.class
+
+# Logs
+*.log
+appium.log
+appium.pid
+
+# IDE
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+*.swp
+*.swo
+
+.DS_Store
+Thumbs.db
+
+
+*.app
+*.ipa
+
+/reports/
+/cucumber-reports/
+
+# Temporal
+*.tmp
+*.bak
+
+node_modules/
+
+*.keystore
+*.jks
+
